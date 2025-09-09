@@ -1,0 +1,104 @@
+ [
+      {
+        "playerId": 1,
+        "name": "Virat Kohli",
+        "country": "India",
+        "image": "https://i.ibb.co.com/njSWR58/Virat-Kohli-great-indian-cricket-player-PNG-1696788601-794378088.webp",
+        "role": "Batsman",
+        "battingType": "Right-hand bat",
+        "bowlingType": "Right-arm medium",
+        "biddingPrice": 15000
+      },
+      {
+        "playerId": 2,
+        "name": "Ben Stokes",
+        "country": "England",
+        "image": "https://i.ibb.co.com/5RmRgJV/ben-stokes.webp",
+        "role": "All-rounder",
+        "battingType": "Left-hand bat",
+        "bowlingType": "Right-arm fast-medium",
+        "biddingPrice": 13000
+      },
+      {
+        "playerId": 3,
+        "name": "Pat Cummins",
+        "country": "Australia",
+        "image": "https://i.ibb.co.com/FmJyTcY/Pat-Cummins-Australian-cricketer-free-transparent-PNG-image-1696313566-241608443.webp",
+        "role": "Bowler",
+        "battingType": "Right-hand bat",
+        "bowlingType": "Right-arm fast",
+        "biddingPrice": 18000
+      },
+      {
+        "playerId": 4,
+        "name": "Babar Azam",
+        "country": "Pakistan",
+        "image": "https://i.ibb.co.com/FzwPkmT/babar-azam-new-jersey-free-png-photo-1717411213-1755023614.webp",
+        "role": "Batsman",
+        "battingType": "Right-hand bat",
+        "bowlingType": "None",
+        "biddingPrice": 14000
+      },
+      {
+        "playerId": 5,
+        "name": "Kane Williamson",
+        "country": "New Zealand",
+        "image": "https://i.ibb.co.com/0DZC18F/Kane-Williamson-New-Zealand-cricketer-free-png-photo-1696494013-1967883506.webp",
+        "role": "Batsman",
+        "battingType": "Right-hand bat",
+        "bowlingType": "Right-arm offbreak",
+        "biddingPrice": 12000
+      },
+      {
+        "playerId": 6,
+        "name": "Rashid Khan",
+        "country": "Afghanistan",
+        "image": "https://i.ibb.co.com/Kq2cBHB/Rashid-Khan-Afghan-cricketer-free-transparent-PNG-Photo-1695979412-465309417.webp",
+        "role": "Bowler",
+        "battingType": "Right-hand bat",
+        "bowlingType": "Right-arm legbreak",
+        "biddingPrice": 17000
+      },
+      {
+        "playerId": 7,
+        "name": "Jos Buttler",
+        "country": "England",
+        "image": "https://i.ibb.co.com/k33hY8b/Jos-Buttler-English-cricketer-free-transparent-HD-PNG-photo-1696493666-412449554.webp",
+        "role": "Wicketkeeper",
+        "battingType": "Right-hand bat",
+        "bowlingType": "None",
+        "biddingPrice": 16000
+      },
+      {
+        "playerId": 8,
+        "name": "Jasprit Bumrah",
+        "country": "India",
+        "image": "https://i.ibb.co.com/3FCvMMX/Jasprit-Bumrah-Indian-cricketer-free-PNG-photo-1696440089-1610171878.webp",
+        "role": "Bowler",
+        "battingType": "Right-hand bat",
+        "bowlingType": "Right-arm fast",
+        "biddingPrice": 19000
+      },
+      {
+        "playerId": 9,
+        "name": "Trent Boult",
+        "country": "New Zealand",
+        "image": "https://i.ibb.co.com/pn428bC/Trent-Boult-New-Zealand-cricketer-PNG-Image-1697219781-1358191177.webp",
+        "role": "Bowler",
+        "battingType": "Right-hand bat",
+        "bowlingType": "Left-arm fast-medium",
+        "biddingPrice": 14500
+      },
+      {
+        "playerId": 10,
+        "name": "Shakib Al Hasan",
+        "country": "Bangladesh",
+        "image": "https://i.ibb.co.com/3hq8YJJ/Shakib-Al-Hasan-Bangladeshi-cricket-player-free-HD-PNG-1696592199-95921327.webp",
+        "role": "All-rounder",
+        "battingType": "Left-hand bat",
+        "bowlingType": "Left-arm orthodox",
+        "biddingPrice": 15500
+      }
+    ]
+
+  
